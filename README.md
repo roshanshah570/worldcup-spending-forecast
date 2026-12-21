@@ -88,7 +88,7 @@ Tested with Python 3.13 and these package versions:
 ```bash
 git clone https://github.com/roshanshah570/worldcup-spending-forecast.git
 cd worldcup-spending-forecast
-pip install pandas numpy matplotlib seaborn scikit-learn statsmodels pmdarima jupyter
+pip install -r requirements.txt
 jupyter notebook notebooks/04_quantifying_results.ipynb
 ```
 
