@@ -68,6 +68,21 @@ I first used MAPE, but switched to MASE because many values are close to zero, w
 | `data/` | Raw and cleaned data |
 | `outputs/` | Charts and result tables |
 
+## Requirements
+
+Tested with Python 3.13 and these package versions:
+
+| Package | Version | Used for |
+|---|---|---|
+| pandas | 3.1.2 | Data cleaning |
+| numpy | 2.5.5 | Calculations |
+| statsmodels | 0.15.0 | SARIMA models |
+| pmdarima | 2.1.1 | Automatic model selection |
+| scikit-learn | 1.10.0 | Validation splits and error metrics |
+| matplotlib | 3.11.2 | Charts |
+| seaborn | 0.13.2 | Charts |
+| jupyter | 1.1.1 | Running the notebooks |
+
 ## Run it yourself
 
 ```bash
